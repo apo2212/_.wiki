@@ -1,8 +1,8 @@
 package com.bober.profvecher.data
 
-1# data class CategoryElements(
+ data class CategoryElements(
     val id: Int,
-#2   val Image: Int,
+   val Image: Int,
     val title: String,
     val name: String,
     val prise: String,
