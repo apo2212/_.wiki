@@ -2,7 +2,7 @@ package com.bober.profvecher.data
 
 1# data class CategoryElements(
     val id: Int,
-#1   val Image: Int,
+#2   val Image: Int,
     val title: String,
     val name: String,
     val prise: String,
